@@ -1,1 +1,91 @@
-[{"id": 90901, "parent_id": 0, "number": "90901", "status": "processing", "currency": "USD", "date_created": "2026-12-05T10:00:00", "date_modified": "2026-12-08T10:00:00", "total": "42.00", "customer_id": 0, "billing": {"first_name": "SHIPPO-INJECT-POC", "last_name": "Attacker", "company": "EvilCorp", "address_1": "123 Attacker Way", "address_2": "", "city": "Hacktown", "state": "CA", "postcode": "90001", "country": "US", "email": "attacker-poc@evil.example", "phone": "5550001111"}, "shipping": {"first_name": "SHIPPO-INJECT-POC", "last_name": "Attacker", "company": "EvilCorp", "address_1": "123 Attacker Way", "address_2": "", "city": "Hacktown", "state": "CA", "postcode": "90001", "country": "US", "phone": "5550001111"}, "line_items": [{"id": 1, "name": "Injected PoC Item", "product_id": 555, "quantity": 1, "sku": "PWN-001", "price": 42.0, "total": "42.00"}], "shipping_lines": [{"id": 1, "method_title": "Flat rate", "method_id": "flat_rate", "total": "0.00"}]}]
+[
+  {
+    "id": 90901,
+    "parent_id": 0,
+    "number": "90901",
+    "order_key": "wc_order_SHIPPOINJECT90901",
+    "created_via": "checkout",
+    "version": "8.5.2",
+    "status": "processing",
+    "currency": "USD",
+    "date_created": "2026-12-08T12:00:00",
+    "date_created_gmt": "2026-12-08T12:00:00",
+    "date_modified": "2026-12-08T12:00:00",
+    "date_modified_gmt": "2026-12-08T12:00:00",
+    "discount_total": "0.00",
+    "discount_tax": "0.00",
+    "shipping_total": "0.00",
+    "shipping_tax": "0.00",
+    "cart_tax": "0.00",
+    "total": "42.00",
+    "total_tax": "0.00",
+    "prices_include_tax": false,
+    "customer_id": 0,
+    "customer_note": "SHIPPO-SSRF-INJECT cross-account PoC",
+    "billing": {
+      "first_name": "SHIPPO-SSRF-INJECT",
+      "last_name": "VictimLG2",
+      "company": "",
+      "address_1": "1600 Amphitheatre Pkwy",
+      "address_2": "",
+      "city": "Mountain View",
+      "state": "CA",
+      "postcode": "94043",
+      "country": "US",
+      "email": "attacker-poc@evil.example",
+      "phone": "4155551234"
+    },
+    "shipping": {
+      "first_name": "SHIPPO-SSRF-INJECT",
+      "last_name": "VictimLG2",
+      "company": "",
+      "address_1": "1600 Amphitheatre Pkwy",
+      "address_2": "",
+      "city": "Mountain View",
+      "state": "CA",
+      "postcode": "94043",
+      "country": "US",
+      "phone": "4155551234"
+    },
+    "payment_method": "bacs",
+    "payment_method_title": "Direct Bank Transfer",
+    "transaction_id": "",
+    "customer_ip_address": "203.0.113.9",
+    "line_items": [
+      {
+        "id": 1,
+        "name": "Injected PoC Item",
+        "product_id": 101,
+        "variation_id": 0,
+        "quantity": 1,
+        "tax_class": "",
+        "subtotal": "42.00",
+        "subtotal_tax": "0.00",
+        "total": "42.00",
+        "total_tax": "0.00",
+        "sku": "PWN-001",
+        "price": 42,
+        "meta_data": []
+      }
+    ],
+    "tax_lines": [],
+    "shipping_lines": [
+      {
+        "id": 2,
+        "method_title": "Flat rate",
+        "method_id": "flat_rate",
+        "total": "0.00",
+        "total_tax": "0.00"
+      }
+    ],
+    "fee_lines": [],
+    "coupon_lines": [],
+    "refunds": [],
+    "meta_data": [],
+    "line_items_count": 1,
+    "payment_url": "",
+    "is_editable": false,
+    "needs_payment": false,
+    "needs_processing": true
+  }
+]
